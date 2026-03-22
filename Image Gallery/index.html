@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<head>
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<html>
+    <h2>Nature Image Gallery</h2>
+    <div class="active">
+    <button onclick="filterImages('all')" >All</button> 
+    <button onclick="filterImages('beach')">Beach</button>
+    <button onclick="filterImages('forest')">Forest</button> 
+    <button onclick="filterImages('mountain')">Mountain</button> 
+    </div>
+    <div class="gallery">
+        <img src="image/beach1.jpeg"class="beach">
+        <img src="image/beach2.jpeg" class="beach">
+        <img src="image/beach3.jpeg" class="beach">
+        <img src="image/beach4.jpeg" class="beach">
+      
+    
+        <img src="image/forest1.jpeg" class="forest">
+        <img src="image/forest2.jpeg" class="forest">
+        <img src="image/forest3.jpeg" class="forest">
+        <img src="image/forest4.jpeg" class="forest">
+       
+
+        <img src="image/mountain1.jpeg" class="mountain">
+        <img src="image/mountain2.jpeg" class="mountain">
+        <img src="image/mountain3.jpeg" class="mountain">
+        <img src="image/mountain4.jpeg" class="mountain">
+    </div>
+    <div class="preview" id="previewBox">
+
+<span class="close" onclick="closePreview()">×</span>
+<button class="pre" onclick="prevImage()"><</button>
+<img id="previewImg">
+<button class="next" onclick="nextImage()">></button>
+</div>
+</html>
+<script src="script.js"></script>
